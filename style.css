@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Quicksand", sans-serif;
+    color: #7a2e4d;
+    background: linear-gradient(135deg, #ffe0ec, #ffd1e3, #ffeef5);
+    overflow-x: hidden;
+}
+
+main {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+h1 {
+    font-family: "Pacifico", cursive;
+    font-size: 2.4rem;
+    margin: 0 0 8px;
+    color: #e0457b;
+}
+
+.subtitulo {
+    margin: 0 0 24px;
+    font-size: 1.1rem;
+}
+
+.moldura {
+    background: white;
+    padding: 10px;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(224, 69, 123, 0.3);
+}
+
+video {
+    width: 100%;
+    border-radius: 16px;
+    display: block;
+}
+
+.contador {
+    margin: 24px 0;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+button {
+    font-family: inherit;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: white;
+    background: #e0457b;
+    border: none;
+    border-radius: 999px;
+    padding: 14px 32px;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgba(224, 69, 123, 0.4);
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.07);
+}
+
+.mensagem {
+    margin-top: 24px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 20px;
+    line-height: 1.6;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s, transform 0.8s;
+}
+
+.mensagem.mostrar {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* corações caindo */
+.coracao {
+    position: fixed;
+    top: -40px;
+    pointer-events: none;
+    z-index: 0;
+    animation-name: cair;
+    animation-timing-function: linear;
+}
+
+@keyframes cair {
+    to {
+        transform: translateY(110vh) rotate(40deg);
+    }
+}
